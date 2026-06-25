@@ -1,0 +1,33 @@
+Nome,Categoria,Calorie,Proteine,Grassi,Carbo,Prezzo,Note,Tipo_Pasto,Sottocategoria
+Fette Biscottate e Marmellata,Cereali,150,3.0,1.5,32.0,0.50,glutine,colazione,solido
+Fette Biscottate SG,Cereali,145,2.5,2.0,30.0,0.90,solo_celiaci,colazione,solido
+Cereali e Muesli,Cereali,180,4.0,2.5,35.0,0.40,glutine,colazione,solido
+Cereali Mais SG,Cereali,175,3.5,2.0,36.0,0.80,solo_celiaci,colazione,solido
+Biscotti Secchi,Cereali,400,7.0,12.0,65.0,0.40,glutine,colazione,solido
+Biscotti Secchi SG,Cereali,410,5.5,14.0,62.0,1.10,solo_celiaci,colazione,solido
+Yogurt Greco,Latticini,110,18.0,0.4,8.0,1.20,lattosio,colazione,liquido
+Latte,Latticini,64,3.3,3.6,4.9,0.50,lattosio,colazione,liquido
+Yogurt (Senza Lattosio),Latticini,60,10.0,0.4,4.0,1.80,solo_lattosio,colazione,liquido
+Latte (Senza Lattosio),Latticini,65,3.3,1.5,5.0,2.00,solo_lattosio,colazione,liquido
+Frutta Fresca,Frutta,55,0.8,0.3,13.0,0.50,normale,spuntino,frutta
+Frutta Secca,Frutta Secca,600,20.0,50.0,15.0,0.80,normale,spuntino,frutta_secca
+Pasta,Cereali,350,13.0,2.5,70.0,0.50,glutine,pranzo,primo
+Pasta SG (Riso/Mais),Cereali,355,7.0,1.5,78.0,1.20,solo_celiaci,pranzo,primo
+Riso o Cous Cous,Cereali,340,10.0,1.0,75.0,0.60,normale,pranzo,primo
+Pasta di Legumi,Cereali,330,22.0,2.0,50.0,1.00,normale,pranzo,primo_speciale
+Patate,Tuberi,80,2.0,0.1,18.0,0.30,normale,sempre,carbo_alternativo
+Pane,Cereali,260,9.0,1.0,55.0,0.40,glutine,sempre,carbo_alternativo
+Pane SG,Cereali,250,4.0,3.0,50.0,1.50,solo_celiaci,sempre,carbo_alternativo
+Tonno in scatola,Pesce,120,25.0,1.0,0.0,1.20,normale,pranzo,secondo
+Legumi Interi,Legumi,130,9.0,0.6,22.0,0.50,legumi_interi,pranzo,secondo_legume
+Pollo o Tacchino,Carne,160,30.0,3.0,0.0,3.00,normale,cena,secondo
+Vitello,Carne,110,20.0,3.0,0.0,4.00,normale,cena,secondo
+Pesce (Orata/Salmone),Pesce,150,20.0,8.0,0.0,5.00,normale,cena,secondo
+Uovo,Uova,150,13.0,11.0,1.1,0.30,normale,sempre,uovo
+Mozzarella,Latticini,250,18.0,18.0,0.7,1.50,lattosio,sempre,secondo
+Mozzarella (Senza Lattosio),Latticini,245,18.5,17.0,0.8,2.20,solo_lattosio,sempre,secondo
+Ricotta di Vacca,Latticini,140,9.0,11.0,3.5,1.20,lattosio,sempre,secondo
+Ricotta (Senza Lattosio),Latticini,135,9.5,10.0,3.8,1.90,solo_lattosio,sempre,secondo
+Philadelphia,Latticini,225,5.5,21.0,4.0,1.80,lattosio,sempre,secondo
+Philadelphia (Senza Lattosio),Latticini,220,5.0,20.0,4.5,2.40,solo_lattosio,sempre,secondo
+Verdure di stagione,Verdura,25,2.0,0.5,4.0,1.00,normale,sempre,verdura
